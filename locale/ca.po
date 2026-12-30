@@ -21,3 +21,20 @@ msgstr "Ubicació"
 msgctxt "model:product.category-stock.location-account.account,name:"
 msgid "Category - Location - Account"
 msgstr "Categoria - Ubicació - Comptes"
+
+msgctxt "field:product.category,location_accounts:"
+msgid "Location Account"
+msgstr "Compte de la ubicació"
+
+msgctxt "field:product.category-stock.location-account.account,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt ""
+"model:ir.rule.group,name:rule_group_product_category_stock_location_account_account"
+msgid "User in company"
+msgstr "Usuari de l'empresa"
+
+msgctxt "model:product.category-stock.location-account.account,string:"
+msgid "Product Category - Stock Location - Account"
+msgstr "Categoria - Ubicació - Comptes"
